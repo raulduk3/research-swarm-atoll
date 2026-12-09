@@ -4,7 +4,6 @@
 
 [![status: beta](https://img.shields.io/badge/status-beta-f0a04b?style=flat-square)](https://rs.richardalvarez.info)
 [![live swarm](https://img.shields.io/badge/live-rs.richardalvarez.info-2457d6?style=flat-square)](https://rs.richardalvarez.info)
-[![checks](https://img.shields.io/github/actions/workflow/status/raulduk3/research-agent/check.yml?branch=develop&style=flat-square&label=checks)](https://github.com/raulduk3/research-agent/actions/workflows/check.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-2f9e58?style=flat-square)](LICENSE)
 [![python 3.12](https://img.shields.io/badge/python-3.12-3776ab?style=flat-square)](pyproject.toml)
 [![budget: $50/month](https://img.shields.io/badge/budget-%2450%2Fmonth-585144?style=flat-square)](deploy/beta/README.md#how-it-works)
