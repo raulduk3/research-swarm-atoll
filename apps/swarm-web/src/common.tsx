@@ -116,8 +116,8 @@ export function Lab() {
       <span className="notice">Output of an automated system, not a scientific claim authored by anyone.</span>
       <span className="rights">
         <span>© 2026 Rick Álvarez</span>
-        <a href="https://github.com/raulduk3/research-agent/blob/main/LICENSE">MIT license</a>
-        <a href="https://github.com/raulduk3/research-agent">GitHub</a>
+        <a href="https://github.com/raulduk3/research-swarm-atoll/blob/main/LICENSE">MIT license</a>
+        <a href="https://github.com/raulduk3/research-swarm-atoll">GitHub</a>
         <a href="/skill.md">skill for agents</a>
       </span>
     </footer>
